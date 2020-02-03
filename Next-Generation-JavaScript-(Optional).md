@@ -1,13 +1,31 @@
 <html>
                 <head>
                 <link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
-               **********# **Next-Gen JavaScript - Summary************
-                </head>
+               **Next Generation JavaScript (Optional)**
+</head>
                 <body>
                 <div class="container">
                 <div class="row">
                 <div class="col-md-10 col-md-offset-1">
                     <p class="lead"><p>I provided a brief introduction into some core next-gen JavaScript features, of course focusing on the ones you'll see the most in this course. Here's a quick summary!</p>
+
+**Next Generation JavaScript (Optional)**
+
+1. Module Introduction 
+
+1. Understanding "let" and "const" 
+
+1. Arrow Functions 
+
+1. Exports and Imports 
+
+1. Understanding Classes 
+
+1. Classes, Properties and Methods 
+
+1. The Spread & Rest Operator 
+
+1. Destructuring 
 
 <h4><strong>let &amp; const</strong></h4>
 
